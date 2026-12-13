@@ -34,6 +34,21 @@
 
 <div align="center">
 
+## 🤝 Pinned · 我参与的开源
+
+| 仓库 | 我的贡献 | 进展 |
+| --- | --- | --- |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | AlwaysOnTop / FancyZones `HexToRGB` 未定义行为修复 · File Locksmith IPC 写入器竞态修复 | ✅ 1 个已合并 |
+| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | `ROLLUP/CUBE` 空输入总计行修复 · `group_by_use_nulls` 键形状修复 · 跳行格式下 `_row_number` 修复 | 🔄 审核中 ×3 |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | 负数右移位计数报错修复（对齐左移行为） | 🔄 审核中 |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 仓库目录服务端分页 · GitHub 数据源接入 · 更新时保留 dev-flow 配置 | ✅ 2 个已合并 |
+
+</div>
+
+---
+
+<div align="center">
+
 ## 📚 专栏 · 我的 CSDN 系列
 
 | 专栏 | 篇数 | 内容 |
