@@ -48,22 +48,6 @@
 
 <div align="center">
 
-## 📚 专栏 · 我的 CSDN 系列
-
-| 专栏 | 篇数 | 内容 |
-| --- | --- | --- |
-| 《C语言进阶篇》 | 38 | 指针 · 内存 · 文件操作 · 工程实战 |
-| 《数据结构&算法》 | 19 | 手写数据结构与经典算法 |
-| 《C++干货基地》 | 14 | C++ 核心特性 · STL · 现代实践 |
-
-🔗 更多专栏（Linux / Docker / QT / PyTorch…）：<a href="https://gezhigu.blog.csdn.net/?type=blog">gezhigu.blog.csdn.net</a>
-
-</div>
-
----
-
-<div align="center">
-
 ## ⚡ 技术栈
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,qt,linux,mysql,docker,bash,git,github" alt="skills" />
