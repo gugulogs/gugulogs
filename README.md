@@ -15,11 +15,11 @@
 <div align="center">
 
 <p>
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B%20%C2%B7%20%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%20%C2%B7%20Linux-00E5FF?style=for-the-badge&labelColor=0D1117" alt="role" />
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B%20%E5%90%8E%E7%AB%AF%20%C2%B7%20Qt%20%E6%A1%8C%E9%9D%A2%20%C2%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20Agent%20%E5%BA%94%E7%94%A8-00E5FF?style=for-the-badge&labelColor=0D1117" alt="role" />
 </p>
 
 <p>
-  🎯 <strong>主攻方向</strong>：C/C++ · 数据结构与算法 · Linux<br/>
+  🎯 <strong>主攻方向</strong>：C/C++ 后端开发 · Qt 桌面开发 · 大模型 Agent 应用<br/>
   🛠️ <strong>技术栈</strong>：C / C++ / Python / QT · Linux / MySQL / Docker · 计算机网络<br/>
   ✍️ <strong>CSDN</strong>：C/C++ 领域优质创作者<br/>
   🚀 <strong>近期在做</strong>：OfferPilot — AI 求职简历助手<br/>
