@@ -69,7 +69,11 @@
 
 ## 🐍 贡献蛇
 
-<img src="https://raw.githubusercontent.com/gugulogs/gugulogs/output/github-contribution-grid-snake.svg" alt="snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gugulogs/gugulogs@output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/gugulogs/gugulogs@output/github-contribution-grid-snake.svg" />
+  <img alt="snake" src="https://cdn.jsdelivr.net/gh/gugulogs/gugulogs@output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
