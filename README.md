@@ -5,8 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=800&color=00E5FF&center=true&vCenter=true&repeat=true&width=640&height=80&lines=Hey+%F0%9F%91%8B+I%27m+%E9%B8%BD%E8%8A%B7%E5%92%95;C%2FC%2B%2B+%C2%B7+%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95;Linux+%C2%B7+MySQL+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C;AI+%E5%BA%94%E7%94%A8+%C2%B7+%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2%E4%BD%9C%E8%80%85+%E2%9C%8D" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=gugulogs&label=Visitors&color=00E5FF&style=for-the-badge&labelColor=0D1117" alt="visitors" />
-<img src="https://img.shields.io/badge/CSDN-889%E4%B8%87%2B%E9%98%85%E8%AF%BB%20%C2%B7%20907%E5%8E%9F%E5%88%9B-00E5FF?style=for-the-badge&logo=csdn&logoColor=white&labelColor=0D1117" alt="csdn" />
-<img src="https://img.shields.io/badge/%E7%B2%89%E4%B8%9D-8.9%E4%B8%87-FF00AA?style=for-the-badge&labelColor=0D1117" alt="fans" />
 
 </div>
 
@@ -23,7 +21,7 @@
 <p>
   🎯 <strong>主攻方向</strong>：C/C++ · 数据结构与算法 · Linux<br/>
   🛠️ <strong>技术栈</strong>：C / C++ / Python / QT · Linux / MySQL / Docker · 计算机网络<br/>
-  ✍️ <strong>CSDN</strong>：C/C++ 领域优质创作者 · 907 篇原创 · 889 万+ 阅读<br/>
+  ✍️ <strong>CSDN</strong>：C/C++ 领域优质创作者<br/>
   🚀 <strong>近期在做</strong>：OfferPilot — AI 求职简历助手<br/>
   📮 <strong>邮箱</strong>：1517100929@163.com
 </p>
